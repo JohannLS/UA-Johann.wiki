@@ -7,6 +7,8 @@ The start of Documentation
 --- | --- | ---
 | Col1txt | Col2txt | Col3txt
 
-![Blue_Flower_image](https://cdn.shopify.com/s/files/1/0035/2754/0782/articles/International_Flower_Day_1200x1200.jpeg?v=1579365491)
+![Blue_Flower_image_web](https://cdn.shopify.com/s/files/1/0035/2754/0782/articles/International_Flower_Day_1200x1200.jpeg?v=1579365491)
 
-![Red_Flower_image](https://github.com/JohannLS/UA-Johann/blob/main/redflower%20resize.jpeg)
+![Red_Flower_image_local](https://github.com/JohannLS/UA-Johann/blob/main/redflower%20resize.jpeg)
+
+[Staticneuron@gmail.com](Mailto:Staticneuron@gmail.com)
