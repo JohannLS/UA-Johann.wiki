@@ -1,5 +1,9 @@
-# Title
-## Subtitle
+# Table of Contents
+1. [My Topic title](#Title-of-the-document)
+2. [My Topic Subtitle](#Sub-title)
+
+# Title of the document
+## Sub-title
 
 The start of Documentation
 
