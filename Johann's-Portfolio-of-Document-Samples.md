@@ -1,9 +1,9 @@
 # Table of Contents
-1. [My Topic title](#Title-of-the-document)
-2. [My Topic Subtitle](#Sub-title)
+1. [My Topic Title](#Title-of-the-document)
+2. [My Topic Subtitle](#Subtitle)
 
 # Title of the document
-## Sub-title
+## Subtitle
 
 The start of Documentation
 
