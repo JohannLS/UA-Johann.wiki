@@ -32,6 +32,6 @@ Once opened you can find basic functionality of calculator found in app. The fol
 | %   | The percentage icon allow for the introduction of percentages
 | +/- | This changes the number on screen to a plus or minus
 
-#Examples
+## Examples
 
 Grandma Mary is going to purchase a drink for $1 and a Sandwich for $2. To find the total amount she would need to use the addition function of the calculator. By following steps in [How to find the Calculator app](#How-to-find-the-Calculator-app) she has pulled up calculator app. Understanding the functions listed in this section [Descriptions of icons](#Descriptions-of-icons-in-app)  '1 + 2 =' are the icons needed in that exact order to find the answer
